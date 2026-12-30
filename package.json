@@ -39,7 +39,7 @@
     "html-inline": "^1.2.0",
     "html-webpack-plugin": "^4.3.0",
     "http-server": "^0.12.3",
-    "minify": "^5.1.1",
+    "minify": "^15.3.1",
     "prettier": "^2.0.5",
     "rollup": "^2.80.0",
     "rollup-plugin-babel": "^4.4.0",
